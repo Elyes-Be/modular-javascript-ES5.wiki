@@ -1,4 +1,4 @@
-# Modular Javascript with ES5
+## Introduction
 
 It is important to build maintainable applications based on reusable components when coding with javascript, and to implement it we should consider some patterns and tools that helps, since native javascript do not contain some built in functionality for doing it.
 
